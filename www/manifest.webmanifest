@@ -1,0 +1,17 @@
+{
+  "name": "OBI · Aprende guitarra",
+  "short_name": "OBI",
+  "description": "Aprende guitarra desde cero: power chords, solos, afinador y metrónomo.",
+  "lang": "es",
+  "start_url": "./index.html#path",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#14100d",
+  "theme_color": "#14100d",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
