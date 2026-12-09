@@ -1,0 +1,8 @@
+{
+  "appId": "cl.obi.guitarra",
+  "appName": "OBI",
+  "webDir": "www",
+  "backgroundColor": "#14100d",
+  "android": { "allowMixedContent": false },
+  "ios": { "contentInset": "never", "limitsNavigationsToAppBoundDomains": false }
+}
